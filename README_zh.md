@@ -30,6 +30,7 @@
 - [Tavily AI](https://tavily.com/) - 专为大语言模型和 RAG 工作流优化的联网搜索引擎。 `[Any Framework]` `[API]`
 - [Jina Reader](https://jina.ai/reader/) - 将任意网页 URL 转换为干净、适合 LLM 阅读的 Markdown。 `[Any Framework]` `[API]`
 - [Firecrawl](https://github.com/mendableai/firecrawl) - 仅需一次 API 调用即可将整个网站转为结构化数据或 Markdown。 `[Any Framework]` `[TypeScript]`
+- [Context.dev](https://docs.context.dev/) - 通过 API 和 MCP 为智能体提供网页搜索、抓取、爬取、结构化提取、文档解析、监控和批处理工具。 `[Any Framework]` `[API/MCP]`
 - [Brave Search MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) - 使用 Brave Search API 为模型提供安全的联网搜索。 `[MCP]` `[TypeScript]`
 
 ## 💻 开发者工具与代码执行
