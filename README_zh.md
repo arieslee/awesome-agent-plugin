@@ -31,6 +31,7 @@
 - [Jina Reader](https://jina.ai/reader/) - 将任意网页 URL 转换为干净、适合 LLM 阅读的 Markdown。 `[Any Framework]` `[API]`
 - [Firecrawl](https://github.com/mendableai/firecrawl) - 仅需一次 API 调用即可将整个网站转为结构化数据或 Markdown。 `[Any Framework]` `[TypeScript]`
 - [Brave Search MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) - 使用 Brave Search API 为模型提供安全的联网搜索。 `[MCP]` `[TypeScript]`
+- [Pocket Drives](https://github.com/RevList/pocket-drives-mcp) - 搜索独立车主的点对点豪华、超跑与电动车租赁。远程 Streamable HTTP：https://pocketdrives.ai/mcp，无需鉴权。 `[MCP]` `[HTTP]`
 
 ## 💻 开发者工具与代码执行
 *用于安全执行代码、集成 Git 仓库以及辅助日常开发流的插件。*
