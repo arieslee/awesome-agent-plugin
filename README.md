@@ -34,6 +34,7 @@
 - [Tavily AI](https://tavily.com/) - A search engine specifically optimized for LLMs and RAG workflows. `[Any Framework]` `[API]`
 - [Jina Reader](https://jina.ai/reader/) - A simple tool that converts any URL into clean, LLM-friendly Markdown. `[Any Framework]` `[API]`
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Turns entire websites into structured data or markdown with a single API call. `[Any Framework]` `[TypeScript]`
+- [Context.dev](https://docs.context.dev/) - Gives agents web search, scraping, crawling, structured extraction, document parsing, monitoring, and batch tools through APIs and MCP. `[Any Framework]` `[API/MCP]`
 - [Brave Search MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) - Provides secure web search capabilities to LLMs using Brave Search API. `[MCP]` `[TypeScript]`
 
 ## 💻 Developer Tools & Code Execution
