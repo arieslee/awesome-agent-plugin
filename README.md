@@ -35,6 +35,7 @@
 - [Jina Reader](https://jina.ai/reader/) - A simple tool that converts any URL into clean, LLM-friendly Markdown. `[Any Framework]` `[API]`
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Turns entire websites into structured data or markdown with a single API call. `[Any Framework]` `[TypeScript]`
 - [Brave Search MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) - Provides secure web search capabilities to LLMs using Brave Search API. `[MCP]` `[TypeScript]`
+- [Statsnet MCP](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. Remote: `https://statsnet.co/mcp`. `[MCP]` `[Remote]`
 
 ## 💻 Developer Tools & Code Execution
 *Plugins for secure code execution, Git integration, and development workflows.*
