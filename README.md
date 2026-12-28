@@ -56,6 +56,7 @@
 - [Google Drive & Docs MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive) - MCP Server to read and search metadata/content inside Google Drive. `[MCP]` `[TypeScript]`
 - [Slack Tool Integration](https://github.com/langchain-ai/langchain/tree/master/libs/community/langchain_community/tools/slack) - Send messages, read channels, and manage Slack workspace workflows via LLM. `[LangChain]` `[Python]`
 - [Notion Toolkit](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/tools/llama-index-tools-notion) - Seamless data syncing and page creation inside Notion workspaces. `[LlamaIndex]` `[Python]`
+- [Peeve MCP](https://docs.peeve.ai/mcp/overview) - AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom for teams that keep theirs. Remote MCP server at https://mcp.peeve.ai/mcp. `[MCP]` `[Remote]`
 
 ## ⚙️ Protocol & SDKs
 *Core protocols and infrastructure used to build agent plugins and tools.*
